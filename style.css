@@ -1,0 +1,153 @@
+
+/* ページ全体 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    background-color: #eaf0f5;
+    font-family: "Segoe UI", "Yu Gothic", sans-serif;
+    color: #334155;
+    line-height: 1.8;
+}
+
+/* プロフィールカード */
+.profile-card {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ヘッダー */
+header {
+    background-color: #233c57;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 10px 0;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 3px 0;
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #c4d4e5;
+}
+
+/* メインコンテンツ */
+main {
+    padding: 10px 30px;
+}
+
+section {
+    padding: 20px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    font-size: 20px;
+    color: #233c57;
+    margin: 0 0 15px;
+}
+
+section p {
+    font-size: 15px;
+    margin: 0;
+}
+
+/* スキル */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background-color: #edf2f7;
+    color: #233c57;
+    padding: 5px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.qualification {
+    margin-top: 15px;
+}
+
+/* メールアドレス */
+a {
+    color: #356ba0;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+/* SNSボタン */
+.sns-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sns-links a {
+    flex: 1;
+    background-color: #233c57;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+.sns-links a:hover {
+    background-color: #456789;
+}
+
+/* フッター */
+footer {
+    background-color: #f6f8fa;
+    color: #64748b;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 10px 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
